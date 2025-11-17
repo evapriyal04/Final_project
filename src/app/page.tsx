@@ -14,14 +14,15 @@ export const env = {
   },
   
   // Security Questions
-  securityQuestions: {
-    "President": process.env.SECURITY_QUESTION_PRESIDENT || 'Default question?',
-    "Secretary": process.env.SECURITY_QUESTION_SECRETARY || 'Default question?',
-    "Joint Secretary": process.env.SECURITY_QUESTION_JOINT_SECRETARY || 'Default question?',
-    "Treasurer": process.env.SECURITY_QUESTION_TREASURER || 'Default question?',
-    "Joint Treasurer": process.env.SECURITY_QUESTION_JOINT_TREASURER || 'Default question?',
-    "Estate Manager": process.env.SECURITY_QUESTION_ESTATE_MANAGER || 'Default question?',
+   securityQuestions: {
+    "President": process.env.NEXT_PUBLIC_SECURITY_QUESTION_PRESIDENT || 'Default question?',
+    "Secretary": process.env.NEXT_PUBLIC_SECURITY_QUESTION_SECRETARY || 'Default question?',
+    "Joint Secretary": process.env.NEXT_PUBLIC_SECURITY_QUESTION_JOINT_SECRETARY || 'Default question?',
+    "Treasurer": process.env.NEXT_PUBLIC_SECURITY_QUESTION_TREASURER || 'Default question?',
+    "Joint Treasurer": process.env.NEXT_PUBLIC_SECURITY_QUESTION_JOINT_TREASURER || 'Default question?',
+    "Estate Manager": process.env.NEXT_PUBLIC_SECURITY_QUESTION_ESTATE_MANAGER || 'Default question?',
   },
+
   
   // Security Answers
   securityAnswers: {
